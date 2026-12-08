@@ -2,3 +2,5 @@
 Managed by Terraform
 
 Branch protection test
+
+A new commit requires a fresh approval.
